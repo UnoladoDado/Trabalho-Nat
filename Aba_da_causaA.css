@@ -1,0 +1,78 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo geral com degradê igual ao da imagem */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #aaffcc, #004d40);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* TOPO */
+.topo {
+    background-color: #2e8bbd;
+    padding: 15px;
+    border-radius: 5px 5px 0 0;
+}
+
+.topo h3 {
+    font-size: 22px;
+    margin-left: 10px;
+}
+
+.topo h1 {
+    font-size: 55px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+/* CONTEÚDO central */
+.conteudo {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0;
+    padding-top: 20px;
+}
+
+/* BLOCO ESQUERDO – vídeo */
+.caixaVideo {
+    width: 45%;
+    height: 330px;
+    background-color: #2e8bbd;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+
+/* BLOCO DIREITO – texto */
+.caixaTexto {
+    width: 45%;
+    height: 520px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* RODAPÉ */
+.rodape {
+    background-color: #2e8bbd;
+    margin-top: 30px;
+    padding: 15px;
+    width: 40%;
+    border-radius: 5px;
+}
+
+.rodape p {
+    font-size: 16px;
+}

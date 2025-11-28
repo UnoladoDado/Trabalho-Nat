@@ -1,0 +1,1 @@
+ //<img src="../imagens rad/INONA.png" alt="Ícone" >, é assim que colocou a imagem do contato no final. Teste.
